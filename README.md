@@ -1,7 +1,7 @@
 # HGreat's RiffHarbor
 
 Learn guitar with your electric guitar plugged in via a USB guitar cable – the app listens and checks what you play.
-User interface in German.
+User interface in English, German, Spanish, French and Italian.
 
 - **Chords** with chord check (which note is missing, which string rings wrongly), chord-change trainer
 - **Riffs** with running tab, note-by-note check and tempo ladder; paste your own tabs
