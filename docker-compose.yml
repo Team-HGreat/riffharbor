@@ -1,0 +1,13 @@
+services:
+  riffharbor:
+    image: ghcr.io/team-hgreat/riffharbor:latest
+    container_name: riffharbor
+    restart: unless-stopped
+    ports:
+      - "8557:8557"            # web UI: https://<server>:8557
+    environment:
+      - RIFFHARBOR_IP=192.168.1.10   # your server IP (for the certificate), optional
+    volumes:
+      - ./riffharbor-data:/daten          # progress, settings, recordings
+      - /path/to/your/music:/musik:ro      # your music for play-along (optional)
+      - ./riffharbor-certs:/certs         # certificate (created on first start)
