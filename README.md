@@ -37,6 +37,7 @@ services:
       - "8557:8557"                          # web UI: https://<server>:8557
     environment:
       - RIFFHARBOR_IP=192.168.1.10           # your server's IP (goes into the certificate), optional
+      # - RIFFHARBOR_PASSWORD=change-me      # optional, see "Sign-in"
     volumes:
       - ./riffharbor-data:/daten             # progress, settings, recordings
       - /path/to/your/music:/musik:ro        # your music for play-along (optional)
@@ -50,13 +51,29 @@ docker compose up -d
 Then open `https://<your-server>:8557` and accept the certificate warning once.
 **HTTPS is required** – browsers only allow access to the audio input (your guitar) on secure pages, so the container creates a self-signed certificate on first start. To use your own, put `riffharbor.crt` and `riffharbor.key` into the certificate folder.
 
+### Sign-in
+
+The web UI asks for a user name and password. On the first start the container creates a random password and prints it to its log:
+
+```
+docker logs riffharbor
+```
+
+User name: `riffharbor`. Optional settings (`environment:`):
+
+| Variable | What it does |
+|---|---|
+| `RIFFHARBOR_PASSWORD=…` | Your own password (set at every start). |
+| `RIFFHARBOR_USER=…` | Your own user name (default `riffharbor`). |
+| `RIFFHARBOR_NO_AUTH=1` | No sign-in – only if nobody else can reach the server (e.g. behind your own reverse proxy with sign-in). |
+
 ### Folders
 
 | Path in the container | What it is |
 |---|---|
 | `/daten` | Progress, settings, songs, practice history (`state.json`) and recordings (`aufnahmen/`). **Keep this folder** to keep your data across updates. All browsers using the server share this data. |
 | `/musik` | Your music for *Mitspielen* (play-along). Read-only is enough. |
-| `/certs` | HTTPS certificate. |
+| `/certs` | HTTPS certificate and the password hash (`riffharbor.htpasswd`). |
 
 ### Update
 
