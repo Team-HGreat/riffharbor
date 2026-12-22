@@ -3,14 +3,14 @@
 Learn guitar with your electric guitar plugged in via a USB guitar cable – the app listens and checks what you play.
 User interface in English, German, Spanish, French and Italian.
 
-- **Chords** with chord check (which note is missing, which string rings wrongly), chord-change trainer
-- **Riffs** with running tab, note-by-note check and tempo ladder; paste your own tabs
+- **Chords** with chord check (which note is missing, which string rings wrongly), chord-change trainer, **free play** (shows the chord you are playing)
+- **Riffs** with running tab, note-by-note check and tempo ladder; famous public-domain melodies included, paste your own tabs
 - **Timing trainer** – every strum measured in milliseconds, optional silent bars
 - **Ear training** – find notes on the fretboard, major/minor, intervals, play back a note
 - **Jam** – drums, bass and chords in any key, the matching scale lights up on the fretboard
 - **Songbook** – paste chords + lyrics, transpose, capo, auto-scroll
 - **Play-along** – slow down songs from your music folder without changing the pitch, A–B loop
-- **Practice plan & history**, recording, tuner, metronome, amp sounds with reverb/echo/noise gate
+- **Practice plan & history**, recording, tuner, metronome, amp sounds (clean to 60s garage, doom and heavy) with gain, tone and cabinet controls, reverb/echo/noise gate
 
 Part of the TuneHarbor family.
 
