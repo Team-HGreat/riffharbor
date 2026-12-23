@@ -6,10 +6,13 @@ User interface in English, German, Spanish, French and Italian.
 - **Chords** with chord check (which note is missing, which string rings wrongly), chord-change trainer, **free play** (shows the chord you are playing)
 - **Riffs** with running tab, note-by-note check and tempo ladder; famous public-domain melodies included, paste your own tabs
 - **Timing trainer** – every strum measured in milliseconds, optional silent bars
+- **Strumming patterns** – 11 patterns plus your own, checks early, late, missed and extra strokes
+- **Weak spots** – finds the chords and changes that still trip you up and builds a 5-minute practice session
 - **Ear training** – find notes on the fretboard, major/minor, intervals, play back a note
 - **Jam** – drums, bass and chords in any key, the matching scale lights up on the fretboard
+- **Looper** – record a few bars in time and layer up to 8 tracks, with or without backing
 - **Songbook** – paste chords + lyrics, transpose, capo, auto-scroll
-- **Play-along** – slow down songs from your music folder without changing the pitch, A–B loop
+- **Play-along** – slow down songs from your music folder (subfolders included) without changing the pitch, A–B loop
 - **Practice plan & history**, recording, tuner, metronome, amp sounds (clean to 60s garage, doom and heavy) with gain, tone and cabinet controls, reverb/echo/noise gate
 
 Part of the TuneHarbor family.
